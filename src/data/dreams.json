@@ -1,0 +1,44 @@
+[
+  {
+    "id": "dream-house",
+    "title": "Our Dream House",
+    "description": "A cozy retreat filled with warmth, plants, and a sunlit reading corner.",
+    "content": "Our dream house isn't just about brick and mortar; it's about the feeling we build inside it. We envision a cozy home with large windows that let in plenty of natural light, a kitchen where we can cook while dancing to jazz music, a garden filled with wildflowers, and a small library/reading nook where we can curl up together on rainy afternoons.",
+    "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "travel",
+    "title": "Chasing Sunsets Everywhere",
+    "description": "Traveling to faraway lands, tasting local foods, and making the world our map.",
+    "content": "From the historic streets of Kyoto during cherry blossom season, to the quiet fjords of Norway under the green ribbons of the Northern Lights, we want to see it all. We want to collect passport stamps, get lost in cobblestone alleys, try street food we can't pronounce, and watch the sunset from a dozen different coasts, all while holding hands.",
+    "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "marriage",
+    "title": "Our Big Day & Forever",
+    "description": "A celebration of love surrounded by family, friends, and endless smiles.",
+    "content": "A day where we stand before the people we love, promising to choose each other, day after day, in laughter and in tears, in health and in adventure. We see a warm, intimate celebration filled with fairy lights, acoustic music, heartfelt speeches, and a dance floor that never empties. It will be the perfect start to our official 'happily ever after'.",
+    "image": "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "pets",
+    "title": "Our Little Furry Friends",
+    "description": "A home filled with happy barks, soft purrs, and muddy paw prints.",
+    "content": "We dream of having a golden retriever or a fluffy rescue dog running around our backyard, and maybe a sleepy cat napping on the windowsill. We'll take them for walks in the park, laugh at their silly antics, and cuddle them on the couch while we watch our favorite shows. A house is never truly complete without some happy paws!",
+    "image": "https://images.unsplash.com/photo-1477884213975-89db55179601?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "kids",
+    "title": "Building a Family",
+    "description": "Tiny shoes, bedtime stories, and a home echoing with child laughter.",
+    "content": "One day, we want to welcome little versions of us into the world. We'll teach them how to be kind, how to laugh at mistakes, and how to chase their own dreams. We look forward to bedtime stories, school plays, messy art projects on the fridge, and watching them grow into beautiful souls, knowing we built their foundation together.",
+    "image": "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "bucket-list",
+    "title": "Our Ultimate Bucket List",
+    "description": "Crazy adventures, concert nights, and learning new things side-by-side.",
+    "content": "Our bucket list is long and ever-growing: going on a midnight hot-air balloon ride, learning to cook authentic Italian food, stargazing in a dark-sky reserve, attending a concert of our favorite band, and writing a small book together. No adventure is too big or too small, as long as we're ticking it off the list together.",
+    "image": "https://images.unsplash.com/photo-1434064511983-18c6dae20ed5?w=800&auto=format&fit=crop&q=80"
+  }
+]

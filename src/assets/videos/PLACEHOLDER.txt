@@ -1,0 +1,7 @@
+Place your personal relationship video clips in this directory.
+Supported formats: mp4, webm.
+
+To load your videos, copy them to this directory and update the file paths in:
+- src/data/videos.json
+Example path configuration:
+"/src/assets/videos/anniversary_trip.mp4"

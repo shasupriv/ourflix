@@ -1,0 +1,58 @@
+[
+  {
+    "id": "gal-1",
+    "src": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=800&auto=format&fit=crop&q=80",
+    "caption": "Holding hands on our first walk in the park",
+    "date": "September 15, 2023",
+    "aspect": "tall"
+  },
+  {
+    "id": "gal-2",
+    "src": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&auto=format&fit=crop&q=80",
+    "caption": "Under the warm fairy lights of the cafe",
+    "date": "October 22, 2023",
+    "aspect": "square"
+  },
+  {
+    "id": "gal-3",
+    "src": "https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=800&auto=format&fit=crop&q=80",
+    "caption": "That roadtrip where we got completely lost but found a beautiful field",
+    "date": "May 10, 2024",
+    "aspect": "wide"
+  },
+  {
+    "id": "gal-4",
+    "src": "https://images.unsplash.com/photo-1464746133101-a2c3f88e0dd9?w=800&auto=format&fit=crop&q=80",
+    "caption": "Standing together on top of the world during our mountain hike",
+    "date": "June 18, 2024",
+    "aspect": "tall"
+  },
+  {
+    "id": "gal-5",
+    "src": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800&auto=format&fit=crop&q=80",
+    "caption": "Your gorgeous smile when I surprised you at dinner",
+    "date": "July 04, 2024",
+    "aspect": "square"
+  },
+  {
+    "id": "gal-6",
+    "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop&q=80",
+    "caption": "Writing our names on the beach sand",
+    "date": "August 15, 2024",
+    "aspect": "wide"
+  },
+  {
+    "id": "gal-7",
+    "src": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&auto=format&fit=crop&q=80",
+    "caption": "Laughing so hard we couldn't even snap a straight photo!",
+    "date": "October 30, 2024",
+    "aspect": "tall"
+  },
+  {
+    "id": "gal-8",
+    "src": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&auto=format&fit=crop&q=80",
+    "caption": "Celebrating our first anniversary together",
+    "date": "September 12, 2024",
+    "aspect": "square"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "question": "If I had to choose one place to be forever, where would it be?",
+    "options": [
+      "A beach 🏖️",
+      "A mountain ⛰️",
+      "Anywhere in the world 🌍",
+      "Wherever you are ❤️"
+    ],
+    "answer": "A beach 🏖️",
+    "hint": "Listen to your heart... or maybe the sound of the waves!"
+  },
+  {
+    "id": 2,
+    "question": "What is my favorite thing about you?",
+    "options": [
+      "Your smile 😊",
+      "Your caring heart 💕",
+      "The way you make me feel safe 🤗",
+      "Every single thing about you ❤️"
+    ],
+    "answer": "Every single thing about you ❤️",
+    "hint": "It's all-encompassing!"
+  },
+  {
+    "id": 3,
+    "question": "If I miss you, what do I usually do?",
+    "options": [
+      "Call you 📞",
+      "Text you 💬",
+      "Look at your photos 📸",
+      "Think about you all day ❤️"
+    ],
+    "answer": "Call you 📞",
+    "hint": "Hearing your voice instantly makes everything better."
+  },
+  {
+    "id": 4,
+    "question": "What nickname do I love calling you?",
+    "options": [
+      "Baby 🥺",
+      "Thangamee❤️",
+      "harinii😘",
+      "dumb 😊"
+    ],
+    "answer": "Thangamee❤️",
+    "hint": "A sweet Tamil term of endearment."
+  },
+  {
+    "id": 5,
+    "question": "Which gift from you is my favorite?",
+    "options": [
+      "Your hugs 🤗",
+      "Your kisses 💋",
+      "Your time ⏳",
+      "Your love ❤️"
+    ],
+    "answer": "Your love ❤️",
+    "hint": "The most precious gift of all."
+  },
+  {
+    "id": 6,
+    "question": "Who says 'I love you' first most of the time?",
+    "options": [
+      "Me 😍",
+      "You 😘",
+      "Both together ❤️",
+      "Depends 😂"
+    ],
+    "answer": "Both together ❤️",
+    "hint": "It's a beautiful sync."
+  },
+  {
+    "id": 7,
+    "question": "What are you to me?",
+    "options": [
+      "My happiness 😊",
+      "My everything, today and forever ❤️",
+      "My best friend 💖",
+      "My safe place 🏡"
+    ],
+    "answer": "My everything, today and forever ❤️",
+    "hint": "You are my entire world."
+  }
+]

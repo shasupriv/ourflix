@@ -1,0 +1,42 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Exclude root duplicate raw assets (already in public/)
+/[1-7].jpeg
+/Happy-Birthday.mp3
+/child in her.mp4
+/harinii.mp4
+/letter song.mpeg
+/memory 1.mp4
+/netflix sound.mp3
+/puzzle.jpg
+/suprise by her.mp4
+/memories/
+/shuffle/
+
+# Exclude large video assets inside public/ to stay under GitHub's 100MB file size limit
+/public/harinii.mp4
+/public/child_in_her.mp4
+/public/memory_1.mp4

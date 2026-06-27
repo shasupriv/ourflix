@@ -1,0 +1,26 @@
+[
+  {
+    "id": "vid-memory-1",
+    "title": "Define her",
+    "description": "Our special memory video.",
+    "url": "/memory_1.mp4",
+    "thumbnail": "/5.jpeg",
+    "duration": "0:30"
+  },
+  {
+    "id": "vid-suprise-by-her",
+    "title": "surprise by her",
+    "description": "A beautiful surprise by her.",
+    "url": "/suprise_by_her.mp4",
+    "thumbnail": "/2.jpeg",
+    "duration": "0:15"
+  },
+  {
+    "id": "vid-child-in-her",
+    "title": "child in her",
+    "description": "The sweet child inside her.",
+    "url": "/child_in_her.mp4",
+    "thumbnail": "/3.jpeg",
+    "duration": "1:00"
+  }
+]

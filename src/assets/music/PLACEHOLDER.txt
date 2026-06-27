@@ -1,0 +1,7 @@
+Place your romantic tracks, songs, or voice notes (MP3 format) in this directory.
+Supported formats: mp3, wav.
+
+To load your songs, copy them to this directory and update the file paths in:
+- src/data/songs.json
+Example path configuration:
+"/src/assets/music/theme_song.mp3"

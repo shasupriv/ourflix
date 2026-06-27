@@ -1,0 +1,3 @@
+Place any custom SVGs, icons, logos, or stickers in this directory.
+Supported formats: svg, png, jpg.
+You can import them directly inside React pages to display custom graphics.

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "First Date Waltz",
+    "artist": "Our Story Orchestra",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    "cover": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "note": "Plays when we look at our memory lane"
+  },
+  {
+    "id": "2",
+    "title": "Summer Roadtrip",
+    "artist": "Happy Beats",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    "cover": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "note": "Remember our long drive by the beach?"
+  },
+  {
+    "id": "3",
+    "title": "Rainy Cafe Memories",
+    "artist": "Acoustic Chill",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+    "cover": "https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+    "note": "Our favorite spot in the city when it pours"
+  }
+]

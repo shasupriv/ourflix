@@ -1,0 +1,58 @@
+[
+  {
+    "id": "first-chat",
+    "title": "First Text Chat",
+    "date": "August 01, 2023",
+    "description": "A simple 'Hey there!' that ignited a spark. We talked all night until the sun came up.",
+    "icon": "MessageSquare",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "first-call",
+    "title": "First Phone Call",
+    "date": "August 10, 2023",
+    "description": "Hearing your voice for the first time. We were both nervous but couldn't stop giggling.",
+    "icon": "Phone",
+    "image": "https://images.unsplash.com/photo-1523966211575-eb4a02269e9e?w=500&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "first-meet",
+    "title": "First Meet",
+    "date": "September 12, 2023",
+    "description": "Meeting in person at the coffee shop. The online chemistry turned into real magic.",
+    "icon": "MapPin",
+    "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=500&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "first-date",
+    "title": "Our First Date",
+    "date": "September 20, 2023",
+    "description": "A gorgeous evening, walking under the streetlights and sharing ice cream.",
+    "icon": "Heart",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "first-trip",
+    "title": "Our First Trip Together",
+    "date": "May 10, 2024",
+    "description": "Packing our bags and taking a long drive to the coast. Singing at the top of our lungs.",
+    "icon": "Compass",
+    "image": "https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=500&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "birthday-now",
+    "title": "Your Special Day!",
+    "date": "June 26, 2026",
+    "description": "Celebrating you today. This website and all my love are yours forever.",
+    "icon": "Cake",
+    "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=500&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "future-plans",
+    "title": "Our Future Dreams",
+    "date": "Beyond...",
+    "description": "More trips, a cozy home, lots of laughter, and building a life side by side.",
+    "icon": "Sparkles",
+    "image": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500&auto=format&fit=crop&q=80"
+  }
+]

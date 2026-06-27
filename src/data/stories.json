@@ -1,0 +1,70 @@
+[
+  {
+    "id": "first-meet",
+    "category": "love-stories",
+    "title": "The Day We Met",
+    "subtitle": "Where our story began",
+    "date": "September 12, 2023",
+    "description": "It felt like a normal Tuesday, but then you walked in and everything changed forever.",
+    "content": "I remember the exact moment you walked through the door. You were wearing that green jacket and had the biggest smile. We started talking about the most random things, and within five minutes, I felt like I had known you my whole life. That coffee shop became the birthplace of our forever.",
+    "coverImage": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=1000&auto=format&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=600&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": "first-date",
+    "category": "love-stories",
+    "title": "Our First Date",
+    "subtitle": "Butterflies, nervous giggles, and endless chats",
+    "date": "September 20, 2023",
+    "description": "A quiet dinner, a walk under the streetlights, and the realization that you were special.",
+    "content": "I was so nervous my hands were shaking. I spent an hour choosing what to wear, only for you to tell me I looked perfect the second you saw me. We talked for three hours straight, completely ignoring our food, and ended the night walking around the city under a blanket of stars.",
+    "coverImage": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=1000&auto=format&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1464746133101-a2c3f88e0dd9?w=600&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": "beach-sunset",
+    "category": "love-stories",
+    "title": "Sunset by the Shore",
+    "subtitle": "Chasing the sun with you",
+    "date": "August 15, 2024",
+    "description": "A perfect summer afternoon where time stood completely still as the sun touched the ocean.",
+    "content": "We drove up the coast with the windows down and our playlist blasting. By the time we reached the beach, the sky was painted in shades of gold and deep violet. You leaned your head on my shoulder, and as the waves crashed gently, I realized I never wanted to be anywhere else.",
+    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000&auto=format&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1473116763269-25541579ffb7?w=600&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": "ikea-disaster",
+    "category": "funny-moments",
+    "title": "The Great IKEA Assembly Challenge",
+    "subtitle": "Who knew a coffee table had 120 screws?",
+    "date": "November 05, 2023",
+    "description": "Three hours, two missing wooden pegs, and a table that ended up slightly wobbly but full of love.",
+    "content": "We decided to build the coffee table ourselves. What followed was a masterclass in reading instructions upside down, fighting over Allen keys, and laughing so hard we cried when we realized we put the top panel on backwards. In the end, it was perfect because we built it together.",
+    "coverImage": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1000&auto=format&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=600&auto=format&fit=crop&q=80"
+    ]
+  },
+  {
+    "id": "cooking-fiasco",
+    "category": "funny-moments",
+    "title": "The Burnt Pasta Incident",
+    "subtitle": "When a romantic home cooked dinner went up in smoke",
+    "date": "February 14, 2024",
+    "description": "We tried making gourmet hand-rolled pasta, but forgot the water in the pot while dancing.",
+    "content": "It was Valentine's Day. We turned on some jazz music, opened a bottle of grape juice, and started dancing in the kitchen. We got so distracted that the pasta water boiled away completely, leaving us with a charred pot and smoky kitchen. We ended up ordering pizza in our fancy clothes and it was the best night ever.",
+    "coverImage": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=1000&auto=format&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1547592180-85f173990554?w=600&auto=format&fit=crop&q=80"
+    ]
+  }
+]

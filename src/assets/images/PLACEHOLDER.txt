@@ -1,0 +1,11 @@
+Place your personal couple photographs in this directory.
+Supported formats: png, jpg, jpeg, webp, gif.
+
+To replace the images loaded by default, either:
+1. Save your photos in this folder (e.g., first_meet.jpg, beach_sunset.jpg) and update the corresponding URLs in:
+   - src/data/stories.json
+   - src/data/gallery.json
+   - src/data/dreams.json
+   - src/data/timeline.json
+2. Or use local relative paths in JSON files, like:
+   "/src/assets/images/first_meet.jpg"
